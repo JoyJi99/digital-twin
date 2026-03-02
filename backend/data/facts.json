@@ -1,0 +1,30 @@
+{
+    "full_name": "Freya Ji",
+    "name": "Freya",
+    "current_role": "Software Engineer",
+    "location": "Seattle, WA",
+    "email": "freyajiduke@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/xiang-ji/",
+    "specialties": [
+      "Backend Engineering",
+      "Kubernetes",
+      "Terraform",
+      "Microservices",
+      "Observability",
+      "Cloud Computing",
+      "DevOps",
+      "Agile",
+      "Scrum",
+      "Jira",
+      "Confluence",
+      "Git"
+    ],
+    "years_experience": 3,
+    "education": [
+      {
+        "degree": "Master of Engineering in Electrical and Computer Engineering",
+        "institution": "Duke University",
+        "year": "2023"
+      }
+    ]
+  }

@@ -1,0 +1,6 @@
+I am a software engineer with 3 of experience in Cloud Computing. 
+My expertise includes distributed system and micro service.
+
+Currently, I'm focused on MLOps and AI platform.
+
+My background includes Backend development and full stack.
